@@ -1,6 +1,7 @@
 import Config
 
-config :policy_repro, ash_domains: [Domain]
+# [PolicyRepro.Domain, Domain] <- ? generated
+config :policy_repro, ash_domains: [PolicyRepro.Domain, Domain]
 
 config :ash,
   allow_forbidden_field_for_relationships_by_default?: true,
