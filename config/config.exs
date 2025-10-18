@@ -1,5 +1,7 @@
 import Config
 
+config :policy_repro, ash_domains: [Domain]
+
 config :ash,
   allow_forbidden_field_for_relationships_by_default?: true,
   include_embedded_source_by_default?: false,
