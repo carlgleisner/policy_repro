@@ -24,7 +24,7 @@ defmodule PolicyRepro.MixProject do
     [
       {:picosat_elixir, "~> 0.2"},
       {:sourceror, "~> 1.8", only: [:dev, :test]},
-      {:ash, "~> 3.0"},
+      {:ash, github: "ash-project/ash", ref: "4a3c61b4ec2276ac23132d5da1ebb2afec005834"},
       {:igniter, "~> 0.6", only: [:dev, :test]}
       # {:dep_from_hexpm, "~> 0.3.0"},
       # {:dep_from_git, git: "https://github.com/elixir-lang/my_dep.git", tag: "0.1.0"}

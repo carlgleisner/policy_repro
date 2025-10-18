@@ -26,13 +26,6 @@ defmodule PolicyReproTest do
       assert PolicyRepro.Domain.Resource1
              |> Ash.DataLayer.Simple.set_data(data)
              |> Ash.read!() == []
-
-      ## A passing test
-      # assert_raise Ash.Error.Forbidden, fn ->
-      #   PolicyRepro.Domain.Resource1
-      #   |> Ash.DataLayer.Simple.set_data(data)
-      #   |> Ash.read!()
-      # end
     end
   end
 
